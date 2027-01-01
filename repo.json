@@ -1,0 +1,5 @@
+{
+  "format": 4,
+  "name": "slimefun5-bot",
+  "description": "Cloudflare Worker for the Slimefun5 community Discord: relays in-game bug reports (build notifications + slash commands to follow)."
+}
